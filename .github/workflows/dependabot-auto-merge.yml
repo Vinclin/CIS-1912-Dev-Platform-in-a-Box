@@ -20,7 +20,7 @@ jobs:
         id: dependabot-metadata
         uses: dependabot/fetch-metadata@v3
         with:
-          github-token: ${{ secrets.AUTO_MERGE_TOKEN }}
+          github-token: ${{ github.token }}
 
       # Determine whether this update qualifies for auto-merge.
       # Patch and minor version bumps (including security fixes) are safe to
